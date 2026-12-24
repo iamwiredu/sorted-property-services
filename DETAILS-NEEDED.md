@@ -1,6 +1,6 @@
 # Details still needed from Frank
 
-Brand name for this concept: to come (currently "General Rubbish Removal Services").
+Brand name for this concept: Sorted Property Services (proposed; check the ASIC business names register and the .com.au domain before using it).
 
 ## Business details
 - [ ] ABN
