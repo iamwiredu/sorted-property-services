@@ -1,0 +1,27 @@
+# Photo credits
+
+All photos in `images/photos/` are free-licence stock images, used for illustration only.
+They are **not** photos of Frank's own jobs, van or crew. Replace them with real photos before going live where possible.
+
+The site shows these credits at `credits.html`, linked from every page footer. Keep that page (or another visible credit) while the CC BY-SA photos are used.
+
+| File | What it shows | Source | Creator | Licence | Changes |
+|------|---------------|--------|---------|---------|---------|
+| `rubbish-junk.jpg` | Skip loaded with old furniture | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blue_Idol_Quaker_Meeting_House_skip_Thakeham_West_Sussex_England.jpg) | Acabashi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (credit required) | Resized to 1920px wide |
+| `skip-bin.jpg` | Yellow skip | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kencot_yellow_skip_West_Oxfordshire_England.jpg) | Acabashi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (credit required) | Resized to 1920px wide |
+| `green-waste.jpg` | Garden waste bags | [rawpixel](https://www.rawpixel.com/image/5921465/photo-image-public-domain-leaves-free) | Not listed | CC0 public domain | Converted from WebP to JPEG |
+| `construction-waste.jpg` | Excavator on a cleared site | [StockSnap](https://stocksnap.io/photo/construction-equipment-FXFBTLISCO) | See source page | CC0 public domain | None |
+| `garden-maintenance.jpg` | Trimmed hedge and lawn | [StockSnap](https://stocksnap.io/photo/garden-shrubs-77AD8564CC) | See source page | CC0 public domain | None |
+| `cleaning-home.jpg` | Mopping a timber floor | [StockSnap](https://stocksnap.io/photo/mop-sweeping-J4C1WJDMMU) | See source page | CC0 public domain | None |
+| `cleaning-office.jpg` | Tidy office desk | [StockSnap](https://stocksnap.io/photo/minimal-office-SNJ2HCU9HX) | See source page | CC0 public domain | None |
+
+Licences were taken from the Wikimedia Commons file pages and from Openverse (openverse.org), which lists the StockSnap and rawpixel photos as CC0.
+Before going live, open each source link once to confirm the licence is unchanged.
+
+## Notes
+
+- The StockSnap and rawpixel files are the free preview sizes (960 to 1024px wide). That is sharp enough for the cards and service photos.
+  For bigger use, download the full-size originals from the source pages in a browser.
+- Unsplash, Pexels and Pixabay block automated downloads, so none of their photos are used here.
+  If you prefer photos from them, download them by hand from the site and add them to this table.
+- There is no logo yet. The header uses a simple mark and the business name; replace both when the real logo and brand name arrive.
