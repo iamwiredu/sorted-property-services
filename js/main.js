@@ -166,8 +166,10 @@ var REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: r
   document.documentElement.classList.add('curtains');
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('open'); io.unobserve(e.target); } });
-  }, { rootMargin: '0px 0px -12% 0px' });
+  }, { rootMargin: '0px 0px 15% 0px' });
   els.forEach(function (e) { io.observe(e); });
+  // Safety net: never leave a photo covered.
+  window.addEventListener('load', function () { setTimeout(function () { els.forEach(function (e) { e.classList.add('open'); }); }, 4000); });
 })();
 
 // Lists marked data-preview show the row's photo following the cursor (desktop, mouse only).
