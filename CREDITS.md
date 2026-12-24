@@ -14,6 +14,7 @@ The site shows these credits at `credits.html`, linked from every page footer. K
 | `garden-maintenance.jpg` | Trimmed hedge | [WordPress Photo Directory](https://wordpress.org/photos/photo/2946b0af28/) | See source page | CC0 public domain | Resized to 1920px wide |
 | `cleaning-home.jpg` | Mopping a timber floor | [StockSnap](https://stocksnap.io/photo/mop-sweeping-J4C1WJDMMU) | See source page | CC0 public domain | None |
 | `cleaning-office.jpg` | Cleaner mopping a tiled walkway | [WordPress Photo Directory](https://wordpress.org/photos/photo/31367864bb/) | Nilo Velez | CC0 public domain | Resized to 1920px wide |
+| `van-transit.jpg` | White Ford Transit Custom van (home page photo) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ford_Transit_Custom_(2023)_1X7A1645.jpg) | Alexander-93 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (credit required) | Resized to 1920px wide, cropped |
 
 Licences were taken from the Wikimedia Commons file pages, from Openverse (openverse.org), which lists the StockSnap and rawpixel photos as CC0, and from the WordPress Photo Directory, where every photo is CC0.
 Before going live, open each source link once to confirm the licence is unchanged.
