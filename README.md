@@ -14,7 +14,7 @@ The concepts share the same honest content and placeholders; only the design dif
 
 ## This concept
 
-**Look:** Works like a job board: hard black rules, IBM Plex Sans Condensed with IBM Plex Mono labels, square corners and the van's orange as the signal colour. Services are table rows with greyscale photos that turn to colour on hover.
+**Look:** Works like a job board: hard black rules, Barlow Condensed with Barlow, square corners and the van's orange as the signal colour. Services are table rows with greyscale photos that turn to colour on hover.
 
 **Motion:** Quick and mechanical: hero lines slide in, the hero photo shutters down, the van strap line runs as a ticker, service rows flip to black on hover, buttons press in with hard shadows, a radar line sweeps the service area, and photos wipe in from the side. All motion switches off for visitors who turn on reduced motion, and nothing is hidden if JavaScript is off.
 
