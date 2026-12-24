@@ -1,6 +1,6 @@
 /* Concept Orange 1: utility and dispatch.
    Works like a job board: hard black rules, condensed type, monospace labels, the van's orange as signal colour.
-   Motion is mechanical: a ticker strap, rows that invert, lines that draw, a radar sweep over the service area. */
+   Motion is mechanical: rows that invert, lines that draw, a radar sweep over the service area. */
 
 :root {
   --paper: #f4f3ee; --white: #ffffff; --ink: #121212; --muted: #55554f; --orange: #f5a000; --orange-2: #ffb42e; --navy: #1c2541;
@@ -93,13 +93,6 @@ p { margin: 0 0 1em; }
 @keyframes shutter { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
 @keyframes blink { to { visibility: hidden; } }
 
-/* Strap: ticker */
-.strap { background: var(--ink); color: var(--orange); overflow: hidden; border-bottom: var(--rule); }
-.strap-track { display: flex; width: max-content; animation: ticker 22s linear infinite; font-weight: 700; text-transform: uppercase; font-size: 1.2rem; letter-spacing: 0.04em; }
-.strap-track span { padding: 0.8rem 1.25rem; white-space: nowrap; }
-.strap-track span::after { content: "\25A0"; margin-left: 2.5rem; font-size: 0.7em; color: var(--white); vertical-align: 2px; }
-.strap:hover .strap-track { animation-play-state: paused; }
-@keyframes ticker { to { transform: translateX(-33.333%); } }
 
 /* Sections */
 .section { padding: 4rem 0; border-bottom: var(--rule); }
@@ -273,8 +266,6 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .rv:not(.in) { opacity: 1; transform: none; clip-path: none; }
-  .strap-track { width: auto; flex-wrap: wrap; justify-content: center; }
-  .strap-track .dup { display: none; }
   @view-transition { navigation: none; }
 }
 .detail .label { gap: 0; }
