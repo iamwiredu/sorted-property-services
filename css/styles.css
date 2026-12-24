@@ -304,3 +304,7 @@ p { margin: 0 0 1em; }
   .curtains .curtain::after { display: none; }
   .curtains .curtain > img { transform: none; }
 }
+
+/* Real photo in place of a placeholder box */
+.photo-ph.photo-real { padding: 0; border: 0; background: none; overflow: hidden; }
+.photo-ph.photo-real img { width: 100%; height: 100%; min-height: inherit; object-fit: cover; display: block; }
